@@ -20,7 +20,7 @@ try:
         password="class1234",
         database="lms",
         charset="utf8"
-    )
+    ) 
 
     cursor = conn.cursor()
 
